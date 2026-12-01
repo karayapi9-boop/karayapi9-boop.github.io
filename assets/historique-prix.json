@@ -228,7 +228,7 @@
       },
       {
         "date": "2026-12-01",
-        "prix_min": 159.9
+        "prix_min": 156.9
       }
     ],
     "lachute": [
@@ -918,7 +918,7 @@
       },
       {
         "date": "2026-12-01",
-        "prix_min": 149.9
+        "prix_min": 153.9
       }
     ],
     "saint-eustache": [
@@ -1435,7 +1435,7 @@
       {
         "date": "2026-12-01",
         "prix_min": 135.9,
-        "prix_bonisoir": 149.9
+        "prix_bonisoir": 155.9
       }
     ],
     "saint-sauveur": [
@@ -1895,7 +1895,7 @@
       },
       {
         "date": "2026-12-01",
-        "prix_min": 159.9
+        "prix_min": 156.9
       }
     ]
   }
