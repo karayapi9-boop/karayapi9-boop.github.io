@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "date_fr": "lundi 30 novembre 2026",
+  "date": "2026-12-01",
+  "date_fr": "mardi 1er décembre 2026",
   "villes": {
     "saint-jerome": [
       {
@@ -11,7 +11,7 @@
       {
         "station": "Super Gaz · Super Gaz #806",
         "adresse": "840 boul. De Martigny ouest, Saint-Jérôme",
-        "prix": 143.9
+        "prix": 141.9
       },
       {
         "station": "Intergaz · Les produits pétroliers Intergaz",
@@ -19,13 +19,13 @@
         "prix": 143.9
       },
       {
-        "station": "Intergaz · Les produits pétroliers Intergaz",
-        "adresse": "2021 boul. du Curé-Labelle, Saint-Jérôme",
+        "station": "Shell · 9346-9658 Québec Inc.",
+        "adresse": "3 boul. Jérobelle, Saint-Jérôme",
         "prix": 145.9
       },
       {
-        "station": "Petro-Canada · Couche-Tard #676",
-        "adresse": "10 boul. de la Salette, Saint-Jérôme",
+        "station": "Intergaz · Les produits pétroliers Intergaz",
+        "adresse": "174 rue Bélanger, Saint-Jérôme",
         "prix": 145.9
       },
       {
@@ -36,13 +36,18 @@
     ],
     "mirabel": [
       {
+        "station": "Bélisle · Filgo Halte 15",
+        "adresse": "17255 ch. Victor, Mirabel",
+        "prix": 145.9
+      },
+      {
         "station": "Super Gaz · Super gaz ltée #805",
         "adresse": "14533 boul. du Curé-Labelle, Mirabel",
         "prix": 147.9
       },
       {
-        "station": "Bélisle · Comptoir d'essence Bélisle",
-        "adresse": "14630 rte Arthur-Sauvé, Mirabel",
+        "station": "Ultramar · 9447-7411 Quebec Inc",
+        "adresse": "8201 rue Saint-Jacques, MIRABEL",
         "prix": 148.9
       },
       {
@@ -51,98 +56,98 @@
         "prix": 148.9
       },
       {
-        "station": "Ultramar · 9407-0042 QUEBEC INC",
-        "adresse": "8175 ch. du Chicot nord, MIRABEL",
-        "prix": 148.9
-      },
-      {
-        "station": "Couche-Tard · Couche-Tard #1149",
-        "adresse": "8855 rue Saint-Jacques, Mirabel",
+        "station": "Bélisle · Comptoir d'essence Bélisle",
+        "adresse": "14630 rte Arthur-Sauvé, Mirabel",
         "prix": 148.9
       }
     ],
     "blainville": [
       {
-        "station": "Petro-Canada · 9102-7342 QUEBEC INC",
-        "adresse": "55 des Châteaux , Blainville",
-        "prix": 145.9
-      },
-      {
-        "station": "Couche-Tard · Couche-Tard #150",
-        "adresse": "603 boul. du Curé-Labelle, Blainville",
-        "prix": 145.9
-      },
-      {
-        "station": "Couche-Tard · Couche-Tard #179",
-        "adresse": "398 boul. du Curé-Labelle, Blainville",
-        "prix": 145.9
+        "station": "Petro-Canada · 9262-9583 QUEBEC INC",
+        "adresse": "1217 du Curé-Labelle , Blainville",
+        "prix": 149.9
       },
       {
         "station": "Shell · 9303-7349 QUEBEC INC",
         "adresse": "400 Boul. De La Seigneurie ouest, BLAINVILLE",
-        "prix": 156.9
+        "prix": 162.9
       },
       {
         "station": "Ultramar · 9386-6622 QUEBEC INC",
         "adresse": "1445 boul. Michèle-Bohec, BLAINVILLE",
-        "prix": 156.9
+        "prix": 162.9
+      },
+      {
+        "station": "Esso · 9486-1994 Québec Inc.",
+        "adresse": "50 boul. de la Seigneurie, Blainville",
+        "prix": 162.9
+      },
+      {
+        "station": "Petro-Canada · 9102-7342 QUEBEC INC",
+        "adresse": "55 des Châteaux , Blainville",
+        "prix": 162.9
       }
     ],
     "sainte-therese": [
       {
         "station": "Shell · 2759-6402 QUÉBEC INC.",
         "adresse": "22 boul. du Curé-Labelle, Sainte-Thérèse",
-        "prix": 145.9
+        "prix": 162.9
       },
       {
         "station": "Petro-Canada · 9475-9396 QUÉBEC INC",
         "adresse": "56 du Curé-Labelle , Sainte-Thérèse",
-        "prix": 145.9
+        "prix": 162.9
       },
       {
         "station": "Ultramar · GARAGE LABELLE & CHALIFOUX INC",
         "adresse": "126 Boul. du Curé-Labelle, Sainte-Thérèse",
-        "prix": 145.9
+        "prix": 162.9
       },
       {
         "station": "Esso · Harnois Énergies Inc.",
         "adresse": "166 rue Turgeon, Sainte-Thérèse",
-        "prix": 145.9
+        "prix": 162.9
       },
       {
         "station": "Esso · Harnois Énergies Inc.",
         "adresse": "301 boul. du Coteau, Sainte-Thérèse",
-        "prix": 152.9
+        "prix": 162.9
       }
     ],
     "saint-eustache": [
       {
-        "station": "Shell · 2759-6402 Québec Inc.",
-        "adresse": "22 boul. Arthur-Sauvé, Saint-Eustache",
-        "prix": 148.9
+        "station": "Esso · 9502-2828 QUÉBEC INC.",
+        "adresse": "507 ch. de la Grande-Côte, Saint-Eustache",
+        "prix": 145.9
       },
       {
-        "station": "Ultramar · 9501-2837 QUEBEC INC.",
-        "adresse": "491 boul. Arthur-Sauvé, SAINT-EUSTACHE",
-        "prix": 148.9
+        "station": "Esso · 9169-6047 Québec Inc.",
+        "adresse": "490 boul. Arthur-Sauvé, Saint-Eustache",
+        "prix": 146.9
+      },
+      {
+        "station": "Couche-Tard · Couche-Tard #1079",
+        "adresse": "802 boul. Arthur-Sauvé, Saint-Eustache",
+        "prix": 146.9
       },
       {
         "station": "Shell · Filgo St-Eustache",
         "adresse": "798 boul. Arthur-Sauvé, Saint-Eustache",
-        "prix": 148.9
+        "prix": 146.9
       },
       {
-        "station": "Esso · 9502-2828 QUÉBEC INC.",
-        "adresse": "507 ch. de la Grande-Côte, Saint-Eustache",
-        "prix": 148.9
-      },
-      {
-        "station": "Bélisle · Comptoir d'essence Bélisle",
-        "adresse": "555 rue Saint-Eustache, Saint-Eustache",
-        "prix": 148.9
+        "station": "Ultramar · 9501-2837 QUEBEC INC.",
+        "adresse": "491 boul. Arthur-Sauvé, SAINT-EUSTACHE",
+        "prix": 146.9
       }
     ],
     "saint-colomban": [
+      {
+        "station": "Harnois · Harnois Énergies Inc.",
+        "adresse": "60 montée de l'Église, Saint-Colomban",
+        "prix": 149.9
+      },
       {
         "station": "Ultramar · 9490-1857 Quebec Inc.",
         "adresse": "444 Côte St Paul, SAINT-COLOMBAN",
@@ -157,46 +162,36 @@
         "station": "Esso · Harnois Énergies Inc.",
         "adresse": "446 côte Saint-Paul, Saint-Colomban",
         "prix": 149.9
-      },
-      {
-        "station": "Harnois · Harnois Énergies Inc.",
-        "adresse": "60 montée de l'Église, Saint-Colomban",
-        "prix": 149.9
       }
     ],
     "lachute": [
       {
         "station": "Mobil · BCP IV Service Station LP",
         "adresse": "367 rue Principale, Lachute",
+        "prix": 132.9
+      },
+      {
+        "station": "Ultramar · Garage Pierre Paul Desforges Inc",
+        "adresse": "203 rue Principale, LACHUTE",
+        "prix": 133.9
+      },
+      {
+        "station": "Ultramar · 9560-9319 QUEBEC Inc.",
+        "adresse": "131 av. de la Providence, LACHUTE",
         "prix": 133.9
       },
       {
         "station": "Ultramar · DARCY LATOUR",
         "adresse": "1295 rue Principale, LACHUTE",
-        "prix": 135.9
+        "prix": 133.9
       },
       {
-        "station": "Ultramar · Garage Pierre Paul Desforges Inc",
-        "adresse": "203 rue Principale, LACHUTE",
-        "prix": 135.9
-      },
-      {
-        "station": "Ultramar · 9560-9319 QUEBEC Inc.",
-        "adresse": "131 av. de la Providence, LACHUTE",
-        "prix": 135.9
-      },
-      {
-        "station": "Sonic · Sonichoix Lachute",
-        "adresse": "340 av. Bethany, Lachute",
+        "station": "Canadian Tire · La Société Canadian Tire Ltée",
+        "adresse": "93 av. Bethany, Lachute",
         "prix": 139.9
       }
     ],
     "saint-sauveur": [
-      {
-        "station": "Esso · Harnois Énergies Inc.",
-        "adresse": "201 av. de la Gare, Saint-Sauveur",
-        "prix": 147.9
-      },
       {
         "station": "Petro-Canada · 9446-7404 QUEBEC INC",
         "adresse": "165 Jean-Adam , Saint-Sauveur",
@@ -215,6 +210,11 @@
       {
         "station": "Ultramar · Gestion Tommar SENC",
         "adresse": "24 av. Saint-Denis, SAINT-SAUVEUR",
+        "prix": 147.9
+      },
+      {
+        "station": "Esso · Harnois Énergies Inc.",
+        "adresse": "201 av. de la Gare, Saint-Sauveur",
         "prix": 147.9
       }
     ]
