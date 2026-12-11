@@ -268,7 +268,7 @@
    },
    {
     "date": "2026-12-11",
-    "prix_min": 158.9
+    "prix_min": 148.9
    }
   ],
   "lachute": [
@@ -538,7 +538,7 @@
    },
    {
     "date": "2026-12-11",
-    "prix_min": 135.9
+    "prix_min": 130.9
    }
   ],
   "mirabel": [
@@ -1685,7 +1685,7 @@
    {
     "date": "2026-12-11",
     "prix_min": 141.9,
-    "prix_bonisoir": 149.9
+    "prix_bonisoir": 146.9
    }
   ],
   "saint-sauveur": [
@@ -2225,7 +2225,7 @@
    },
    {
     "date": "2026-12-11",
-    "prix_min": 158.9
+    "prix_min": 148.9
    }
   ]
  }
