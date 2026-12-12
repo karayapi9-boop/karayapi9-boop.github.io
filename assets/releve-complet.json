@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "date_fr": "vendredi 11 décembre 2026",
+ "date": "2026-12-12",
+ "date_fr": "samedi 12 décembre 2026",
  "villes": {
   "saint-jerome": [
    {
@@ -46,76 +46,81 @@
     "prix": 146.9
    },
    {
+    "station": "Shell · 2759-6402 Québec Inc.",
+    "adresse": "14035 boul. du Curé-Labelle, Mirabel",
+    "prix": 148.9
+   },
+   {
+    "station": "Shell · 2759-6402 QUÉBEC INC.",
+    "adresse": "13150 boul. du Curé-Labelle, Mirabel",
+    "prix": 148.9
+   },
+   {
     "station": "Ultramar · 9407-0042 QUEBEC INC",
     "adresse": "8175 ch. du Chicot nord, MIRABEL",
-    "prix": 148.9
-   },
-   {
-    "station": "Ultramar · 9437-0277 QUEBEC INC",
-    "adresse": "12446 route Arthur-Sauvé, MIRABEL",
-    "prix": 148.9
-   },
-   {
-    "station": "Ultramar · 9447-7411 Quebec Inc",
-    "adresse": "8201 rue Saint-Jacques, MIRABEL",
     "prix": 148.9
    }
   ],
   "blainville": [
    {
+    "station": "Esso · 9486-1994 Québec Inc.",
+    "adresse": "50 boul. de la Seigneurie, Blainville",
+    "prix": 165.9
+   },
+   {
     "station": "Petro-Canada · 9102-7342 QUEBEC INC",
     "adresse": "55 des Châteaux , Blainville",
-    "prix": 148.9
-   },
-   {
-    "station": "Couche-Tard · Couche-Tard #150",
-    "adresse": "603 boul. du Curé-Labelle, Blainville",
-    "prix": 152.9
-   },
-   {
-    "station": "Couche-Tard · Couche-Tard #179",
-    "adresse": "398 boul. du Curé-Labelle, Blainville",
-    "prix": 152.9
-   },
-   {
-    "station": "Couche-Tard · Couche-Tard #1031",
-    "adresse": "1000 boul. du Curé-Labelle, Blainville",
-    "prix": 154.9
+    "prix": 166.9
    },
    {
     "station": "Shell · 9303-7349 QUEBEC INC",
     "adresse": "400 Boul. De La Seigneurie ouest, BLAINVILLE",
-    "prix": 155.9
+    "prix": 166.9
+   },
+   {
+    "station": "Ultramar · 9386-6622 QUEBEC INC",
+    "adresse": "1445 boul. Michèle-Bohec, BLAINVILLE",
+    "prix": 166.9
+   },
+   {
+    "station": "Couche-Tard · Couche-Tard #1031",
+    "adresse": "1000 boul. du Curé-Labelle, Blainville",
+    "prix": 166.9
    }
   ],
   "sainte-therese": [
    {
     "station": "Shell · 2759-6402 QUÉBEC INC.",
     "adresse": "22 boul. du Curé-Labelle, Sainte-Thérèse",
-    "prix": 148.9
-   },
-   {
-    "station": "Ultramar · GARAGE LABELLE & CHALIFOUX INC",
-    "adresse": "126 Boul. du Curé-Labelle, Sainte-Thérèse",
-    "prix": 148.9
+    "prix": 145.9
    },
    {
     "station": "Esso · Harnois Énergies Inc.",
     "adresse": "166 rue Turgeon, Sainte-Thérèse",
-    "prix": 148.9
+    "prix": 165.9
    },
    {
     "station": "Esso · Harnois Énergies Inc.",
     "adresse": "301 boul. du Coteau, Sainte-Thérèse",
-    "prix": 155.9
+    "prix": 165.9
    },
    {
     "station": "Petro-Canada · 9475-9396 QUÉBEC INC",
     "adresse": "56 du Curé-Labelle , Sainte-Thérèse",
-    "prix": 161.9
+    "prix": 166.9
+   },
+   {
+    "station": "Ultramar · GARAGE LABELLE & CHALIFOUX INC",
+    "adresse": "126 Boul. du Curé-Labelle, Sainte-Thérèse",
+    "prix": 166.9
    }
   ],
   "saint-eustache": [
+   {
+    "station": "Shell · 2759-6402 Québec Inc.",
+    "adresse": "22 boul. Arthur-Sauvé, Saint-Eustache",
+    "prix": 148.9
+   },
    {
     "station": "Bélisle · Comptoir d'essence Bélisle",
     "adresse": "555 rue Saint-Eustache, Saint-Eustache",
@@ -127,19 +132,14 @@
     "prix": 148.9
    },
    {
-    "station": "Couche-Tard · Couche-Tard #178",
-    "adresse": "251 av. 25, Saint-Eustache",
-    "prix": 149.9
-   },
-   {
-    "station": "Bélisle · Les Pétroles Bélisle & Bélisle inc.",
-    "adresse": "215 rue Saint-Laurent, Saint-Eustache",
-    "prix": 149.9
+    "station": "Shell · Filgo St-Eustache",
+    "adresse": "798 boul. Arthur-Sauvé, Saint-Eustache",
+    "prix": 148.9
    },
    {
     "station": "Shell · 2759-6402 QUÉBEC INC.",
     "adresse": "475 av. 25, Saint-Eustache",
-    "prix": 151.9
+    "prix": 149.9
    }
   ],
   "saint-colomban": [
