@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "date_fr": "mardi 15 décembre 2026",
+  "date": "2026-12-16",
+  "date_fr": "mercredi 16 décembre 2026",
   "villes": {
     "saint-jerome": [
       {
@@ -63,83 +63,83 @@
     ],
     "blainville": [
       {
-        "station": "Petro-Canada · 9102-7342 QUEBEC INC",
-        "adresse": "55 des Châteaux , Blainville",
+        "station": "Petro-Canada · 9262-9583 QUEBEC INC",
+        "adresse": "1217 du Curé-Labelle , Blainville",
         "prix": 149.9
-      },
-      {
-        "station": "Shell · 9303-7349 QUEBEC INC",
-        "adresse": "400 Boul. De La Seigneurie ouest, BLAINVILLE",
-        "prix": 150.9
-      },
-      {
-        "station": "Ultramar · 9386-6622 QUEBEC INC",
-        "adresse": "1445 boul. Michèle-Bohec, BLAINVILLE",
-        "prix": 150.9
       },
       {
         "station": "Esso · 9486-1994 Québec Inc.",
         "adresse": "50 boul. de la Seigneurie, Blainville",
-        "prix": 150.9
+        "prix": 159.9
+      },
+      {
+        "station": "Petro-Canada · 9102-7342 QUEBEC INC",
+        "adresse": "55 des Châteaux , Blainville",
+        "prix": 160.9
       },
       {
         "station": "Couche-Tard · Couche-Tard #1031",
         "adresse": "1000 boul. du Curé-Labelle, Blainville",
-        "prix": 150.9
+        "prix": 160.9
+      },
+      {
+        "station": "Couche-Tard · Couche-Tard #150",
+        "adresse": "603 boul. du Curé-Labelle, Blainville",
+        "prix": 160.9
       }
     ],
     "sainte-therese": [
       {
-        "station": "Petro-Canada · 9475-9396 QUÉBEC INC",
-        "adresse": "56 du Curé-Labelle , Sainte-Thérèse",
-        "prix": 149.9
-      },
-      {
-        "station": "Ultramar · GARAGE LABELLE & CHALIFOUX INC",
-        "adresse": "126 Boul. du Curé-Labelle, Sainte-Thérèse",
-        "prix": 149.9
+        "station": "Esso · Harnois Énergies Inc.",
+        "adresse": "301 boul. du Coteau, Sainte-Thérèse",
+        "prix": 157.9
       },
       {
         "station": "Esso · Harnois Énergies Inc.",
         "adresse": "166 rue Turgeon, Sainte-Thérèse",
-        "prix": 149.9
+        "prix": 159.9
       },
       {
-        "station": "Esso · Harnois Énergies Inc.",
-        "adresse": "301 boul. du Coteau, Sainte-Thérèse",
-        "prix": 150.9
+        "station": "Petro-Canada · 9475-9396 QUÉBEC INC",
+        "adresse": "56 du Curé-Labelle , Sainte-Thérèse",
+        "prix": 160.9
       },
       {
         "station": "Shell · 2759-6402 QUÉBEC INC.",
         "adresse": "22 boul. du Curé-Labelle, Sainte-Thérèse",
-        "prix": 154.9
+        "prix": 161.9
+      },
+      {
+        "station": "Ultramar · GARAGE LABELLE & CHALIFOUX INC",
+        "adresse": "126 Boul. du Curé-Labelle, Sainte-Thérèse",
+        "prix": 163.9
       }
     ],
     "saint-eustache": [
       {
+        "station": "Shell · Filgo St-Eustache",
+        "adresse": "798 boul. Arthur-Sauvé, Saint-Eustache",
+        "prix": 146.9
+      },
+      {
+        "station": "Bélisle · Comptoir d'essence Bélisle",
+        "adresse": "555 rue Saint-Eustache, Saint-Eustache",
+        "prix": 148.9
+      },
+      {
+        "station": "Couche-Tard · Couche-Tard #156",
+        "adresse": "207 boul. Industriel, Saint-Eustache",
+        "prix": 148.9
+      },
+      {
         "station": "Esso · 9169-6047 Québec Inc.",
         "adresse": "490 boul. Arthur-Sauvé, Saint-Eustache",
-        "prix": 147.9
-      },
-      {
-        "station": "Ultramar · 9359-8209 QUEBEC INC",
-        "adresse": "520 ch. de la Grande-Côte, SAINT-EUSTACHE",
-        "prix": 147.9
-      },
-      {
-        "station": "Ultramar · 9501-2837 QUEBEC INC.",
-        "adresse": "491 boul. Arthur-Sauvé, SAINT-EUSTACHE",
-        "prix": 147.9
+        "prix": 159.9
       },
       {
         "station": "Esso · 9502-2828 QUÉBEC INC.",
         "adresse": "507 ch. de la Grande-Côte, Saint-Eustache",
-        "prix": 147.9
-      },
-      {
-        "station": "Couche-Tard · Couche-Tard #123",
-        "adresse": "505 ch. de la Grande-Côte, Saint-Eustache",
-        "prix": 147.9
+        "prix": 159.9
       }
     ],
     "saint-colomban": [
@@ -215,7 +215,7 @@
       {
         "station": "Petro-Canada · 9446-7404 QUEBEC INC",
         "adresse": "165 Jean-Adam , Saint-Sauveur",
-        "prix": 155.9
+        "prix": 157.9
       }
     ]
   }
