@@ -68,23 +68,23 @@
         "prix": 145.9
       },
       {
-        "station": "Shell · 9303-7349 QUEBEC INC",
-        "adresse": "400 Boul. De La Seigneurie ouest, BLAINVILLE",
-        "prix": 149.9
+        "station": "Couche-Tard · Couche-Tard #150",
+        "adresse": "603 boul. du Curé-Labelle, Blainville",
+        "prix": 145.9
+      },
+      {
+        "station": "Couche-Tard · Couche-Tard #179",
+        "adresse": "398 boul. du Curé-Labelle, Blainville",
+        "prix": 145.9
       },
       {
         "station": "Esso · 9486-1994 Québec Inc.",
         "adresse": "50 boul. de la Seigneurie, Blainville",
-        "prix": 149.9
+        "prix": 147.9
       },
       {
-        "station": "Couche-Tard · Couche-Tard #1031",
-        "adresse": "1000 boul. du Curé-Labelle, Blainville",
-        "prix": 149.9
-      },
-      {
-        "station": "Couche-Tard · Couche-Tard #150",
-        "adresse": "603 boul. du Curé-Labelle, Blainville",
+        "station": "Shell · 9303-7349 QUEBEC INC",
+        "adresse": "400 Boul. De La Seigneurie ouest, BLAINVILLE",
         "prix": 149.9
       }
     ],
@@ -112,34 +112,34 @@
       {
         "station": "Esso · Harnois Énergies Inc.",
         "adresse": "301 boul. du Coteau, Sainte-Thérèse",
-        "prix": 149.9
+        "prix": 147.9
       }
     ],
     "saint-eustache": [
       {
-        "station": "Shell · 2759-6402 Québec Inc.",
-        "adresse": "22 boul. Arthur-Sauvé, Saint-Eustache",
-        "prix": 140.9
-      },
-      {
         "station": "Shell · 2759-6402 QUÉBEC INC.",
         "adresse": "475 av. 25, Saint-Eustache",
-        "prix": 140.9
+        "prix": 138.9
+      },
+      {
+        "station": "Shell · 2759-6402 Québec Inc.",
+        "adresse": "22 boul. Arthur-Sauvé, Saint-Eustache",
+        "prix": 139.9
       },
       {
         "station": "Petro-Canada · 9102-7342 QUEBEC INC",
         "adresse": "580 Dubois , Saint-Eustache",
-        "prix": 140.9
-      },
-      {
-        "station": "Esso · 9169-6047 Québec Inc.",
-        "adresse": "490 boul. Arthur-Sauvé, Saint-Eustache",
-        "prix": 140.9
+        "prix": 139.9
       },
       {
         "station": "Ultramar · 9442-1641 Quebec Inc",
         "adresse": "400 Dubois, SAINT-EUSTACHE",
-        "prix": 140.9
+        "prix": 139.9
+      },
+      {
+        "station": "Petro-Canada · 9485-1177 Québec Inc.",
+        "adresse": "123 rue Saint-Laurent, Saint-Eustache",
+        "prix": 139.9
       }
     ],
     "saint-colomban": [
