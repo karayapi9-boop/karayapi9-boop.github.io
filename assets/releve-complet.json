@@ -58,6 +58,16 @@
     ],
     "blainville": [
       {
+        "station": "Shell · 9303-7349 QUEBEC INC",
+        "adresse": "400 Boul. De La Seigneurie ouest, BLAINVILLE",
+        "prix": 142.9
+      },
+      {
+        "station": "Ultramar · 9386-6622 QUEBEC INC",
+        "adresse": "1445 boul. Michèle-Bohec, BLAINVILLE",
+        "prix": 142.9
+      },
+      {
         "station": "Esso · 9486-1994 Québec Inc.",
         "adresse": "50 boul. de la Seigneurie, Blainville",
         "prix": 142.9
@@ -68,19 +78,9 @@
         "prix": 142.9
       },
       {
-        "station": "Petro-Canada · 9102-7342 QUEBEC INC",
-        "adresse": "55 des Châteaux , Blainville",
-        "prix": 144.9
-      },
-      {
         "station": "Esso · Couche-Tard #173",
         "adresse": "1059 boul. du Curé-Labelle, Blainville",
-        "prix": 146.9
-      },
-      {
-        "station": "Shell · 9303-7349 QUEBEC INC",
-        "adresse": "400 Boul. De La Seigneurie ouest, BLAINVILLE",
-        "prix": 152.9
+        "prix": 142.9
       }
     ],
     "sainte-therese": [
@@ -90,51 +90,51 @@
         "prix": 142.9
       },
       {
-        "station": "Esso · Harnois Énergies Inc.",
-        "adresse": "166 rue Turgeon, Sainte-Thérèse",
-        "prix": 144.9
-      },
-      {
         "station": "Shell · 2759-6402 QUÉBEC INC.",
         "adresse": "22 boul. du Curé-Labelle, Sainte-Thérèse",
-        "prix": 155.9
+        "prix": 144.9
       },
       {
         "station": "Petro-Canada · 9475-9396 QUÉBEC INC",
         "adresse": "56 du Curé-Labelle , Sainte-Thérèse",
-        "prix": 155.9
+        "prix": 144.9
       },
       {
         "station": "Ultramar · GARAGE LABELLE & CHALIFOUX INC",
         "adresse": "126 Boul. du Curé-Labelle, Sainte-Thérèse",
-        "prix": 155.9
+        "prix": 144.9
+      },
+      {
+        "station": "Esso · Harnois Énergies Inc.",
+        "adresse": "166 rue Turgeon, Sainte-Thérèse",
+        "prix": 144.9
       }
     ],
     "saint-eustache": [
       {
-        "station": "Bélisle · Comptoir d'essence Bélisle",
-        "adresse": "555 rue Saint-Eustache, Saint-Eustache",
-        "prix": 140.9
+        "station": "Shell · 2759-6402 Québec Inc.",
+        "adresse": "22 boul. Arthur-Sauvé, Saint-Eustache",
+        "prix": 138.9
       },
       {
-        "station": "Couche-Tard · Couche-Tard #156",
-        "adresse": "207 boul. Industriel, Saint-Eustache",
-        "prix": 140.9
+        "station": "Shell · 2759-6402 QUÉBEC INC.",
+        "adresse": "475 av. 25, Saint-Eustache",
+        "prix": 138.9
       },
       {
         "station": "Petro-Canada · 9102-7342 QUEBEC INC",
         "adresse": "580 Dubois , Saint-Eustache",
-        "prix": 147.9
+        "prix": 138.9
       },
       {
-        "station": "Petro-Canada · 9485-1177 Québec Inc.",
-        "adresse": "123 rue Saint-Laurent, Saint-Eustache",
-        "prix": 147.9
+        "station": "Esso · 9169-6047 Québec Inc.",
+        "adresse": "490 boul. Arthur-Sauvé, Saint-Eustache",
+        "prix": 138.9
       },
       {
-        "station": "Couche-Tard · Couche-Tard #178",
-        "adresse": "251 av. 25, Saint-Eustache",
-        "prix": 147.9
+        "station": "Ultramar · 9442-1641 Quebec Inc",
+        "adresse": "400 Dubois, SAINT-EUSTACHE",
+        "prix": 138.9
       }
     ],
     "saint-colomban": [
@@ -166,24 +166,24 @@
         "prix": 123.9
       },
       {
+        "station": "Sonic · Sonichoix Lachute",
+        "adresse": "340 av. Bethany, Lachute",
+        "prix": 125.9
+      },
+      {
         "station": "Ultramar · 9140-7544 Quebec Inc",
         "adresse": "495 av. Bethany, LACHUTE",
-        "prix": 125.9
+        "prix": 127.9
+      },
+      {
+        "station": "Couche-Tard · Couche-Tard #1130",
+        "adresse": "446 av. Bethany, Lachute",
+        "prix": 127.9
       },
       {
         "station": "Ultramar · DARCY LATOUR",
         "adresse": "1295 rue Principale, LACHUTE",
-        "prix": 125.9
-      },
-      {
-        "station": "Ultramar · Garage Pierre Paul Desforges Inc",
-        "adresse": "203 rue Principale, LACHUTE",
-        "prix": 125.9
-      },
-      {
-        "station": "Sonic · Sonichoix Lachute",
-        "adresse": "340 av. Bethany, Lachute",
-        "prix": 125.9
+        "prix": 127.9
       }
     ],
     "saint-sauveur": [
